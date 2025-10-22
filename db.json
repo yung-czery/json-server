@@ -1,0 +1,44 @@
+{
+  "posts": [
+    {
+      "id": 1,
+      "title": "Jak zacząć z JavaScriptem",
+      "body": "JavaScript to język, który pozwala tworzyć interaktywne strony internetowe. W tym poście poznasz podstawy składni i kilka praktycznych przykładów."
+    },
+    {
+      "id": 2,
+      "title": "10 trików w CSS, które musisz znać",
+      "body": "Od prostych gradientów po nowoczesne layouty z flexboxem i gridem — te wskazówki pomogą Ci pisać czytelniejszy i skuteczniejszy CSS."
+    },
+    {
+      "id": 3,
+      "title": "Fetch API w praktyce",
+      "body": "Fetch API umożliwia pobieranie danych z serwera w prosty sposób. Zobacz, jak zrobić zapytanie GET i wyświetlić wyniki na stronie."
+    }
+  ],
+  "comments": [
+    {
+      "id": 1,
+      "body": "Świetny artykuł! Dzięki za wyjaśnienie podstaw.",
+      "postId": 1
+    },
+    {
+      "id": 2,
+      "body": "Proszę o więcej przykładów z kodem, szczególnie o async/await.",
+      "postId": 1
+    },
+    {
+      "id": 3,
+      "body": "Nie znałem kilku z tych trików, fajne zestawienie!",
+      "postId": 2
+    },
+    {
+      "id": 4,
+      "body": "Super! Fetch API faktycznie ułatwia życie.",
+      "postId": 3
+    }
+  ],
+  "profile": {
+    "name": "typicode"
+  }
+}
